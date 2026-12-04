@@ -1,0 +1,62 @@
+name: Weekly Spindle Thermal Error Paper Push
+
+on:
+  schedule:
+    # 每周一北京时间 08:30 自动执行（UTC 00:30）
+    - cron: '30 0 * * 1'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: '回溯检索天数（留空默认按 config.json）'
+        required: false
+        default: ''
+      ignore_history:
+        description: '是否忽略历史去重强制重推（true/false）'
+        required: false
+        default: 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run paper fetcher and push to WeChat
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          PUSHPLUS_TOPIC: ${{ secrets.PUSHPLUS_TOPIC }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          OPENALEX_EMAIL: ${{ secrets.OPENALEX_EMAIL }}
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.days }}" ]; then
+            ARGS="$ARGS --days ${{ github.event.inputs.days }}"
+          fi
+          if [ "${{ github.event.inputs.ignore_history }}" = "true" ]; then
+            ARGS="$ARGS --ignore-history"
+          fi
+          python paper_pusher.py $ARGS
+
+      - name: Commit updated sent history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/sent_history.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update pushed paper history"
+            git push
+          fi
