@@ -1,0 +1,88 @@
+{
+  "research_profile": "面向无内部图纸商用电主轴的“灰箱热网络 + 深度学习（PINN/状态空间）”非稳态热误差建模与跨工况预测，重点关注热滞后（Thermal Hysteresis）、变转速、频繁间歇启停、宽环境温差外推及数据-机理融合可解释性。",
+  "lookback_days": 30,
+  "max_papers_per_push": 8,
+  "min_relevance_score": 3,
+  "queries": [
+    {
+      "name": "主轴与机床热误差核心",
+      "openalex_filter": "title_and_abstract.search:(\"thermal error\" AND (spindle OR \"machine tool\"))"
+    },
+    {
+      "name": "电主轴热变形与热滞后",
+      "openalex_filter": "title_and_abstract.search:(\"thermal deformation\" AND (\"motorized spindle\" OR \"machine tool spindle\" OR \"high-speed spindle\"))"
+    },
+    {
+      "name": "主轴灰箱热网络与物理信息建模",
+      "openalex_filter": "title_and_abstract.search:((\"thermal network\" OR \"lumped parameter\" OR \"physics-informed\" OR \"thermal hysteresis\") AND (spindle OR \"machine tool\"))"
+    }
+  ],
+  "priority_journals": [
+    "Journal of Manufacturing Systems",
+    "Applied Thermal Engineering",
+    "Mechanical Systems and Signal Processing",
+    "The International Journal of Advanced Manufacturing Technology",
+    "International Journal of Advanced Manufacturing Technology",
+    "International Journal of Machine Tools and Manufacture",
+    "Measurement",
+    "Case Studies in Thermal Engineering",
+    "CIRP Annals",
+    "Precision Engineering",
+    "Journal of Manufacturing Processes",
+    "ISA Transactions",
+    "IEEE Transactions on Industrial Informatics",
+    "IEEE/ASME Transactions on Mechatronics",
+    "Engineering Applications of Artificial Intelligence",
+    "International Journal of Thermal Sciences",
+    "Proceedings of the Institution of Mechanical Engineers Part B Journal of Engineering Manufacture",
+    "Mechanical Engineering",
+    "中国机械工程",
+    "机械工程学报"
+  ],
+  "boost_keywords": {
+    "physics-informed": 5,
+    "physics-guided": 5,
+    "pinn": 5,
+    "gray-box": 5,
+    "grey-box": 5,
+    "lumped parameter": 5,
+    "thermal network": 4,
+    "state-space": 4,
+    "state space": 4,
+    "thermal hysteresis": 5,
+    "hysteresis": 3,
+    "motorized spindle": 4,
+    "machine tool spindle": 4,
+    "ultra-precision": 3,
+    "intermittent": 4,
+    "time-varying": 3,
+    "variable speed": 3,
+    "cross-condition": 4,
+    "transfer learning": 3,
+    "interpretable": 3,
+    "data-model fusion": 4,
+    "digital twin": 3,
+    "thermal error": 3,
+    "spindle": 2
+  },
+  "required_any_keywords": [
+    "thermal",
+    "temperature",
+    "heat",
+    "hysteresis",
+    "lptn",
+    "热误差",
+    "热网络",
+    "热变形"
+  ],
+  "exclude_keywords": [
+    "mitotic spindle",
+    "sleep spindle",
+    "muscle spindle",
+    "chromosome",
+    "oocyte",
+    "neuron",
+    "cancer",
+    "tumor"
+  ]
+}
