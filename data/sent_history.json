@@ -1,0 +1,42 @@
+{
+  "https://doi.org/10.1177/09544054261509312": {
+    "title": "Deformation-information neural network modeling of machine-tool spindle thermal error considering thermal hysteresis",
+    "journal": "Proceedings of the Institution of Mechanical Engineers Part B Journal of Engineering Manufacture",
+    "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.1016/j.applthermaleng.2026.134144": {
+    "title": "A hybrid physics-guided data-driven neural network for thermal error modeling in motorized spindle systems",
+    "journal": "Applied Thermal Engineering",
+    "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.1007/s00170-026-19473-9": {
+    "title": "Data-efficient transfer learning for real-time cross-condition spindle thermal error compensation",
+    "journal": "The International Journal of Advanced Manufacturing Technology",
+    "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.1016/j.ijthermalsci.2026.111488": {
+    "title": "Physics-informed steady-state thermal response modeling and cooling optimization for high-speed motorized spindles",
+    "journal": "International Journal of Thermal Sciences",
+    "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.3390/machines14121411": {
+    "title": "Mechanism-Guided Thermal Network–LSTM Residual Fusion for Spindle Thermal Deformation Prediction Under Variable Speed Conditions",
+    "journal": "Machines",
+    "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.1016/j.rineng.2026.114514": {
+    "title": "Hierarchical lumped-parameter thermal network models for transient temperature prediction of spindle bearings",
+    "journal": "Results in Engineering",
+    "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.3390/jmmp10120537": {
+    "title": "Thermal Deformation Prediction of a High-Speed Motorized Spindle Using a Two-Stage Attention-LSTM–SSA-BP Framework",
+    "journal": "Journal of Manufacturing and Materials Processing",
+    "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.1007/s00170-026-19545-w": {
+    "title": "Balancing thermal error and energy efficiency in high-speed single- and dual-spindles: an experimental and data-driven study of cooling parameters",
+    "journal": "The International Journal of Advanced Manufacturing Technology",
+    "pushed_at": "2026-12-04T01:25:39"
+  }
+}
