@@ -38,5 +38,25 @@
     "title": "Balancing thermal error and energy efficiency in high-speed single- and dual-spindles: an experimental and data-driven study of cooling parameters",
     "journal": "The International Journal of Advanced Manufacturing Technology",
     "pushed_at": "2026-12-04T01:25:39"
+  },
+  "https://doi.org/10.1016/j.ymssp.2026.115227": {
+    "title": "Long-duration thermal error real-time compensation of CNC machine tools based on Modified-Informer",
+    "journal": "Mechanical Systems and Signal Processing",
+    "pushed_at": "2026-12-07T08:39:51"
+  },
+  "https://doi.org/10.1016/j.engappai.2026.116693": {
+    "title": "Thermal error modeling and compensation of linear feed drive system for surface mount technology machine",
+    "journal": "Engineering Applications of Artificial Intelligence",
+    "pushed_at": "2026-12-07T08:39:51"
+  },
+  "https://doi.org/10.62051/ijmee.v8n8.08": {
+    "title": "Analytical Modeling of Thermal-dynamic Coupling in the Hob Spindle System of a Dry Hobbing Machine Tool",
+    "journal": "International Journal of Mechanical and Electrical Engineering",
+    "pushed_at": "2026-12-07T08:39:51"
+  },
+  "https://doi.org/10.20944/preprints202611.1233.v1": {
+    "title": "Study and Experimental Investigation on Thermal Dynamic Characteristics of a Dual Ball-Screw Feed System Considering Cooling Channel Heat Dissipation",
+    "journal": "Preprints.org",
+    "pushed_at": "2026-12-07T08:39:51"
   }
 }
