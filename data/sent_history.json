@@ -58,5 +58,30 @@
     "title": "Study and Experimental Investigation on Thermal Dynamic Characteristics of a Dual Ball-Screw Feed System Considering Cooling Channel Heat Dissipation",
     "journal": "Preprints.org",
     "pushed_at": "2026-12-07T08:39:51"
+  },
+  "https://doi.org/10.1016/j.csite.2026.108810": {
+    "title": "A physics-guided spatio-temporal graph framework for unified modeling and online prediction of thermal error and backlash in CNC feed system",
+    "journal": "Case Studies in Thermal Engineering",
+    "pushed_at": "2026-12-14T14:36:16"
+  },
+  "https://doi.org/10.1016/j.dib.2026.113514": {
+    "title": "Temperature and axial displacement data from a motorized spindle during short stops and cooling withdrawal",
+    "journal": "Data in Brief",
+    "pushed_at": "2026-12-14T14:36:16"
+  },
+  "https://doi.org/10.1117/12.3134077": {
+    "title": "Spindle thermal error modeling with ambient temperature and thermal deformation of large machine tool structures",
+    "journal": "International Conference on New Materials, Machinery, and Vehicle Engineering (NMMVE)",
+    "pushed_at": "2026-12-14T14:36:16"
+  },
+  "https://doi.org/10.1016/j.ijthermalsci.2026.111572": {
+    "title": "FEA-driven thermal sensitivity analysis and experimental validation of workpiece–fixture systems in machining",
+    "journal": "International Journal of Thermal Sciences",
+    "pushed_at": "2026-12-14T14:36:16"
+  },
+  "https://doi.org/10.17683/ijomam/issue26/v1.1": {
+    "title": "RESEARCH ON REAL-TIME COMPENSATION TECHNOLOGY FOR X/Z DUAL-AXIS THERMAL ERRORS OF CNC LATHES BASED ON A PCA-PSO-SVR HYBRID MODEL",
+    "journal": "International Journal of Mechatronics and Applied Mechanics",
+    "pushed_at": "2026-12-14T14:36:16"
   }
 }
